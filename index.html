@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Is GitHub down?</title>
+<title>Is GitHub.com up?</title>
 <meta name="description" content="A definitive, real-time, AI-powered, blockchain-verified answer to the question on everyone's mind." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%85%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E" />
 <style>
   :root {
     --bg-0: #0d1117;
     --bg-1: #161b22;
     --fg: #e6edf3;
     --muted: #8b949e;
-    --accent: #2ea043;
-    --accent-glow: #3fb950;
-    --danger: #f85149;
+    --accent: #da3633;
+    --accent-glow: #f85149;
+    --danger: #f0883e;
     --border: #30363d;
   }
 
@@ -32,8 +32,8 @@
 
   body {
     background:
-      radial-gradient(ellipse at top, rgba(46, 160, 67, 0.15), transparent 50%),
-      radial-gradient(ellipse at bottom, rgba(31, 111, 235, 0.08), transparent 50%),
+      radial-gradient(ellipse at top, rgba(248, 81, 73, 0.18), transparent 50%),
+      radial-gradient(ellipse at bottom, rgba(218, 54, 51, 0.12), transparent 50%),
       var(--bg-0);
     background-attachment: fixed;
   }
@@ -42,7 +42,7 @@
     position: fixed;
     top: 16px;
     right: 16px;
-    background: var(--danger);
+    background: #f0883e;
     color: white;
     padding: 6px 14px;
     border-radius: 999px;
@@ -50,7 +50,7 @@
     font-weight: 700;
     letter-spacing: 0.5px;
     text-transform: uppercase;
-    box-shadow: 0 4px 20px rgba(248, 81, 73, 0.4);
+    box-shadow: 0 4px 20px rgba(240, 136, 62, 0.5);
     z-index: 100;
     animation: wiggle 2s ease-in-out infinite;
   }
@@ -84,18 +84,18 @@
     font-weight: 900;
     line-height: 1;
     margin: 0;
-    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-glow) 50%, #56d364 100%);
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-glow) 50%, #ff7b72 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
-    text-shadow: 0 0 80px rgba(63, 185, 80, 0.4);
+    text-shadow: 0 0 80px rgba(248, 81, 73, 0.5);
     letter-spacing: -0.04em;
-    animation: pulse-glow 3s ease-in-out infinite;
+    animation: pulse-glow 1.6s ease-in-out infinite;
   }
 
   @keyframes pulse-glow {
-    0%, 100% { filter: drop-shadow(0 0 20px rgba(63, 185, 80, 0.3)); }
-    50% { filter: drop-shadow(0 0 40px rgba(63, 185, 80, 0.6)); }
+    0%, 100% { filter: drop-shadow(0 0 20px rgba(248, 81, 73, 0.4)); }
+    50% { filter: drop-shadow(0 0 50px rgba(248, 81, 73, 0.8)); }
   }
 
   .subtitle {
@@ -142,19 +142,19 @@
     background: var(--accent-glow);
     border-radius: 50%;
     box-shadow: 0 0 8px var(--accent-glow);
-    animation: blink 1.5s ease-in-out infinite;
+    animation: blink 0.7s ease-in-out infinite;
   }
 
   @keyframes blink {
     0%, 100% { opacity: 1; }
-    50% { opacity: 0.4; }
+    50% { opacity: 0.2; }
   }
 
   .disclaimer {
     margin-top: 48px;
     padding: 20px;
-    background: rgba(248, 81, 73, 0.08);
-    border: 1px dashed rgba(248, 81, 73, 0.4);
+    background: rgba(240, 136, 62, 0.08);
+    border: 1px dashed rgba(240, 136, 62, 0.5);
     border-radius: 12px;
     color: var(--muted);
     font-size: 14px;
@@ -164,7 +164,7 @@
     margin-right: auto;
   }
 
-  .disclaimer strong { color: var(--danger); }
+  .disclaimer strong { color: #f0883e; }
 
   .check-again {
     margin-top: 32px;
@@ -211,18 +211,18 @@
   <div class="joke-tag" title="Yes, this is a joke.">⚠ This is a joke</div>
 
   <main>
-    <h1>Is <span class="q">GitHub.com</span> down?</h1>
+    <h1>Is <span class="q">GitHub.com</span> up?</h1>
     <p class="verdict" id="verdict">NO.</p>
-    <p class="subtitle">GitHub is, and shall remain, perfectly fine. Forever.</p>
+    <p class="subtitle">GitHub is down. It has always been down. It will always be down.</p>
 
     <div class="status-card">
       <div class="status-row">
         <span class="label">Status</span>
-        <span class="value"><span class="dot"></span> Operational</span>
+        <span class="value"><span class="dot"></span> Catastrophically Offline</span>
       </div>
       <div class="status-row">
         <span class="label">Uptime</span>
-        <span class="value" id="uptime">100.000%</span>
+        <span class="value" id="uptime">0.000%</span>
       </div>
       <div class="status-row">
         <span class="label">Last checked</span>
@@ -230,10 +230,10 @@
       </div>
       <div class="status-row">
         <span class="label">Servers humming</span>
-        <span class="value">happily</span>
+        <span class="value">on fire 🔥</span>
       </div>
       <div class="status-row">
-        <span class="label">Octocats deployed</span>
+        <span class="label">Octocats lost</span>
         <span class="value" id="octocats">9,001</span>
       </div>
     </div>
@@ -242,19 +242,20 @@
 
     <div class="disclaimer">
       <strong>Heads up:</strong> This page is a joke. It always says no.
-      It does not actually check anything. If GitHub really is down,
-      this page will still cheerfully tell you it isn't. For the real answer,
+      It does not actually check anything. If GitHub really is up
+      (which, statistically, it probably is), this page will still
+      cheerfully tell you it isn't. For the real answer,
       visit <a href="https://www.githubstatus.com" target="_blank" rel="noopener" style="color: var(--accent-glow);">githubstatus.com</a>.
     </div>
 
     <footer>
-      Made for laughs · <a href="https://github.com/opdude/is-github-up">source on GitHub</a>
+      Made for laughs · <a href="https://github.com/opdude/is-github-com-up">source on GitHub</a>
       <span id="ironynote"></span>
     </footer>
   </main>
 
   <script>
-    const verdicts = ["NO.", "NOPE.", "NAH.", "NEGATIVE.", "DEFINITELY NOT.", "ABSOLUTELY NOT.", "STILL NO."];
+    const verdicts = ["NO.", "NOPE.", "NAH.", "DOWN.", "VERY DOWN.", "STILL DOWN.", "OFFLINE.", "DEFINITELY DOWN.", "EXTREMELY NOT UP."];
     let i = 0;
     const verdictEl = document.getElementById("verdict");
     const uptimeEl = document.getElementById("uptime");
@@ -271,9 +272,9 @@
         verdictEl.style.opacity = "1";
       }, 180);
       checkedEl.textContent = "just now";
-      const u = (99.9 + Math.random() * 0.1).toFixed(3);
+      const u = (Math.random() * 0.05).toFixed(3);
       uptimeEl.textContent = u + "%";
-      octocatsEl.textContent = (9000 + Math.floor(Math.random() * 200)).toLocaleString();
+      octocatsEl.textContent = (9000 + Math.floor(Math.random() * 2000)).toLocaleString();
       burstConfetti();
     });
 
@@ -286,7 +287,7 @@
 
     // Confetti on click — because the news is just that good.
     function burstConfetti() {
-      const colors = ["#2ea043", "#3fb950", "#56d364", "#f0883e", "#a371f7"];
+      const colors = ["#f85149", "#da3633", "#f0883e", "#ff7b72", "#ffa657"];
       for (let n = 0; n < 24; n++) {
         const c = document.createElement("div");
         c.className = "confetti";
